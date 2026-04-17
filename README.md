@@ -15,3 +15,6 @@ A simple CSS that displays 5 playing cards (Ace through 5) using only HTML and C
 - CSS positioning and layout techniques
 - Creating card designs with CSS
 - Structuring HTML for visual elements
+
+##Preview
+https://meatra0704.github.io/playing_card_display/
